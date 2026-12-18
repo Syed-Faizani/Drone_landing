@@ -1,0 +1,5 @@
+swig
+gymnasium[box2d]==0.29.1
+torch
+numpy
+matplotlib
